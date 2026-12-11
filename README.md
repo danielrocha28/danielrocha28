@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=danielrocha28&theme=tokyo-night&hide_border=true" alt="Gráfico de atividade" />
+  <img src="https://ghchart.rshah.org/36BCF7/danielrocha28" alt="Contribuições" width="100%" />
 </p>
 
 <p align="center">
